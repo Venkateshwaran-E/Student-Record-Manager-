@@ -28,25 +28,20 @@ StudentManagement/
 └── README.md              # This file
 ```
 
-Verify installation:
-```bash
-dotnet --version
-```
-
-Step 2: Create Project
+Step 1: Create Project
 ```bash
 mkdir StudentManagement
 cd StudentManagement
 dotnet new console
 ```
 
-Step 3: Add Files
+Step 2: Add Files
 Copy the following files into the project directory:
 - `Student.cs`
 - `StudentService.cs`
 - `Program.cs`
 
- Step 4: Update Project File
+ Step 3: Update Project File
 Replace the content of `StudentManagement.csproj` with:
 ```xml
 <Project Sdk="Microsoft.NET.Sdk">
@@ -208,6 +203,7 @@ Student not found.
 
 
  
+
 
 
 
