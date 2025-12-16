@@ -16,11 +16,7 @@ Each student record contains:
 - Age (integer) - Student's age
 - Department (string) - Academic department
 - Marks (list of integers) - List of marks/grades
-
-Technology Stack
-- Language: C# (.NET 8.0)
-- Application Type: Console Application
-- Data Storage: In-memory (List<Student>)
+  
 
 Project Structure
 ```
@@ -31,15 +27,6 @@ StudentManagement/
 ├── StudentManagement.csproj # Project configuration file
 └── README.md              # This file
 ```
-
-Prerequisites
-- .NET 8.0 SDK or higher
-- Any text editor or IDE (Visual Studio, VS Code, Rider)
-
- Installation & Setup
-
- Step 1: Install .NET SDK
-Download and install .NET 8.0 SDK from: https://dotnet.microsoft.com/download/dotnet/8.0
 
 Verify installation:
 ```bash
@@ -71,28 +58,8 @@ Replace the content of `StudentManagement.csproj` with:
   </PropertyGroup>
 </Project>
 ```
-
-How to Run
-
- Method 1: Using Command Line
-```bash
-cd StudentManagement
-dotnet run
-```
-
- Method 2: Using Visual Studio
-1. Open `StudentManagement.csproj`
-2. Press F5 or click "Run"
-
- Method 3: Build and Run Executable
-```bash
-dotnet build
-dotnet run
-```
-
- Usage Instructions
-
- Main Menu
+Usage Instructions
+Main Menu
 ```
 --- Student Management System ---
 1. Add Student
@@ -241,5 +208,6 @@ Student not found.
 
 
  
+
 
 
